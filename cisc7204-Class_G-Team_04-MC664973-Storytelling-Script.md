@@ -6,7 +6,7 @@ Hello. I am Gu Yujie, MC664973, from Class G Team 04. Our project studies visito
 
 # Slide 2
 
-Our team had six members. Ke studied the questions and statistics. Chen managed the plan. Lin checked the data and figures. Ren built the code and charts. Xu reviewed the outputs. I was secretary and report lead. I kept records, organized the report and slides, checked causal language and led rehearsal.
+Our team had six members. Ke Guanyu studied the questions and statistics. Chen Weillin managed the plan. Lin Yuqin checked the data and figures. Ren Xuzhi built the code and charts. Xu Jialiang reviewed the outputs. I was secretary and report lead. I kept records, organized the report and slides, checked causal language and led rehearsal.
 
 ---
 
