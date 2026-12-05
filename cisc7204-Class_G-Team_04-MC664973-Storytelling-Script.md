@@ -7,7 +7,7 @@ Hello. I am Gu Yujie, MC664973, from Class G Team 04. Our project studies visito
 # Slide 2
 
 Our team had six members. Ke Guanyu studied the questions and statistics. Chen Weillin managed the plan. Lin Yuqin checked the data and figures. Ren Xuzhi built the code and charts. Xu Jialiang reviewed the outputs. I was secretary and report lead. I kept records, organized the report and slides, checked causal language and led rehearsal.
-
+	
 ---
 
 # Slide 3
@@ -42,7 +42,7 @@ Across all months, overnight visitors and hotel occupancy had a Pearson correlat
 
 # Slide 8
 
-We checked every chart with five questions from Alberto Cairo. Is the chart well designed? Is it true? Does it work? Is it beautiful? Does it give insight? For example, we checked the axes, units, labels, sources and data. Every chart has a short written review in the notebook and report.
+We checked every chart with five questions . Is the chart well designed? Is it true? Does it work? Is it beautiful? Does it give insight? For example, we checked the axes, units, labels, sources and data. Every chart has a short written review in the notebook and report.
 
 ---
 
