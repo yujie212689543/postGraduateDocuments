@@ -1,6 +1,6 @@
 # Slide 1
 
-Hello. I am Gu Yujie, ,a team member of Class G, Team 04 in Data Science and Data Visualization. Our project is titled “Analyzing Visitor Arrivals and Hotel Performance in Macao: Interactive Visualization of Public Data.” The headline we found was simple, but the explanation behind it was not. Tourism returned to Macao, but the traveller changed. In this personal story, I will explain the project, the evidence behind that statement, the visual decisions we made, and the part of this work that I personally owned.
+Hello. I am Gu Yujie, student ID MC664973, from Class G, Team 04 in CISC7204 Data Science and Data Visualization. Our project is titled “Analyzing Visitor Arrivals and Hotel Performance in Macao: Interactive Visualization of Public Data.” The headline we found was simple, but the explanation behind it was not. Tourism returned to Macao, but the traveller changed. In this personal story, I will explain the project, the evidence behind that statement, the visual decisions we made, and the part of this work that I personally owned.
 
 ---
 
