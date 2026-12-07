@@ -1,0 +1,23 @@
+{
+  "id": "conv-1796631997422-dmb1rq2xm",
+  "providerId": "claude",
+  "title": "分析无印良品发酵精华液能否替代suha化妆水",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796631997425,
+  "updatedAt": 1796632014850,
+  "lastResponseAt": 1796632014850,
+  "sessionId": "29fb380b-4be3-4f9e-8633-d1389c5fdcdc",
+  "providerState": {
+    "providerSessionId": "29fb380b-4be3-4f9e-8633-d1389c5fdcdc"
+  },
+  "currentNote": "护肤品使用指南.md",
+  "usage": {
+    "model": "sonnet[1m]",
+    "inputTokens": 2234,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 15744,
+    "contextWindow": 1000000,
+    "contextTokens": 17978,
+    "percentage": 2
+  }
+}
