@@ -4,8 +4,8 @@
   "title": "润色修改测评文档内容",
   "titleGenerationStatus": "success",
   "createdAt": 1797603974029,
-  "updatedAt": 1797603997943,
-  "lastResponseAt": 1797603997943,
+  "updatedAt": 1797604274263,
+  "lastResponseAt": 1797604274263,
   "sessionId": "48dceab2-c0d9-4a8d-98c2-6e38abbad057",
   "providerState": {
     "providerSessionId": "48dceab2-c0d9-4a8d-98c2-6e38abbad057"
@@ -13,11 +13,11 @@
   "currentNote": "如龙 8 评测.md",
   "usage": {
     "model": "sonnet[1m]",
-    "inputTokens": 239,
+    "inputTokens": 186,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 19968,
+    "cacheReadInputTokens": 23552,
     "contextWindow": 1000000,
-    "contextTokens": 20207,
+    "contextTokens": 23738,
     "percentage": 2
   }
 }
