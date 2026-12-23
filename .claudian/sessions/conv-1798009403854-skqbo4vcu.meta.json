@@ -1,0 +1,23 @@
+{
+  "id": "conv-1798009403854-skqbo4vcu",
+  "providerId": "claude",
+  "title": "Fix GitHub Desktop and Obsidian proxy settings",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798009403854,
+  "updatedAt": 1798009505769,
+  "lastResponseAt": 1798009505769,
+  "sessionId": "02d38faa-ca3f-4b89-9d09-6af9077274a7",
+  "providerState": {
+    "providerSessionId": "02d38faa-ca3f-4b89-9d09-6af9077274a7"
+  },
+  "currentNote": "一些技术配置上的文档/开发工具/git上传配置.md",
+  "usage": {
+    "model": "sonnet[1m]",
+    "inputTokens": 173,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 46848,
+    "contextWindow": 1000000,
+    "contextTokens": 47021,
+    "percentage": 5
+  }
+}
